@@ -1,5 +1,5 @@
 #### Eclipse
-The project was developed on Eclipse Oxygen [Download](https://projects.eclipse.org/releases/oxygen)
+The project was developed on [Eclipse Oxygen](https://projects.eclipse.org/releases/oxygen)
 ##### Plugins
 * Typescript plugin : goto [https://github.com/palantir/eclipse-typescript](https://github.com/palantir/eclipse-typescript) and follow instructions
 
