@@ -11,7 +11,7 @@ Features
 * Modify order of the waypoint using drag & drop feature
 * Calculate duration and distance between two waypoint
 * Calculate global duration and distance of the tour, and optimize them using Google Map optimization features
-* Add support assistant to help
+* Bring support through an assistant to help user
 * Save data into database on the fly (no save button required)
 
 Technologies
