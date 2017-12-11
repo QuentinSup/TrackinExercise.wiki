@@ -2,6 +2,7 @@
 The project was developed on [Eclipse Oxygen](https://projects.eclipse.org/releases/oxygen)
 ##### Plugins
 * Typescript plugin : goto [https://github.com/palantir/eclipse-typescript](https://github.com/palantir/eclipse-typescript) and follow instructions
+* LESS plugin : unfortunately, there is no effective LESS plugin working with last version of Eclipse
 
 #### Java
 Java 8 ([see more](https://www.java.com/fr/download/faq/java8.xml))
