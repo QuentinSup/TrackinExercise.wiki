@@ -7,6 +7,9 @@ The project was developed with [Eclipse Oxygen](https://projects.eclipse.org/rel
 #### Java
 Java 8 ([see more](https://www.java.com/fr/download/faq/java8.xml))
 
+#### MySQL
+You need to install last version of MySQL database [https://www.mysql.com/fr/](https://www.mysql.com/fr/) (Community edition is fine)
+
 #### Typescript
 The projet use Typescript [https://www.typescriptlang.org](https://www.typescriptlang.org). You need to install Typescript to compile typescript files (.ts) onto javascript (.js)
 
